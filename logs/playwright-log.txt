@@ -1,0 +1,61 @@
+{"level":30,"time":"2025-09-29T12:52:33.109Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Listening on 62093"}
+(node:7876) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2025-09-29T12:52:33.228Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-09-29T12:52:33.931Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Adding browser to stack: chromium, version: 134.0.6998.35"}
+{"level":30,"time":"2025-09-29T12:52:33.933Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-09-29T12:52:33.932Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-09-29T12:52:33.946Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-09-29T12:52:33.947Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"currentBrowser: [object Object]"}
+{"level":30,"time":"2025-09-29T12:52:34.056Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Changed active context"}
+{"level":30,"time":"2025-09-29T12:52:34.879Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Video path: undefined"}
+{"level":30,"time":"2025-09-29T12:52:34.880Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Changed active page"}
+{"level":30,"time":"2025-09-29T12:52:36.690Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method newPage"}
+{"level":30,"time":"2025-09-29T12:52:36.702Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method getText"}
+{"level":30,"time":"2025-09-29T12:52:36.703Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Strict mode is enabled, find Locator with css=h3.post-title.entry-title in page."}
+{"level":30,"time":"2025-09-29T12:52:36.846Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Retrieved text for element css=h3.post-title.entry-title containing Download Files"}
+{"level":30,"time":"2025-09-29T12:52:36.846Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method getText"}
+{"level":30,"time":"2025-09-29T12:52:36.856Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method click"}
+{"level":30,"time":"2025-09-29T12:52:36.858Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Strict mode is enabled, find Locator with css=#generateTxt:nth-of-type(1) in page."}
+{"level":30,"time":"2025-09-29T12:52:36.984Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method click"}
+{"level":30,"time":"2025-09-29T12:52:37.000Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method click"}
+{"level":30,"time":"2025-09-29T12:52:37.001Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Strict mode is enabled, find Locator with xpath=//a[text()='Download Text File'] in page."}
+{"level":30,"time":"2025-09-29T12:52:37.236Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method click"}
+{"level":30,"time":"2025-09-29T12:52:37.252Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method download"}
+================= Original suppressed error =================
+Error: Context acceptDownloads is false
+    at download (C:\Python313\Lib\site-packages\Browser\wrapper\index.js:11478:11)
+    at PlaywrightServer.download (C:\Python313\Lib\site-packages\Browser\wrapper\index.js:13132:34)
+    at Object.onReceiveHalfClose (C:\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1461:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:575:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:615:14)
+    at ServerHttp2Stream.<anonymous> (C:\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:382:18)
+    at ServerHttp2Stream.emit (node:events:525:35)
+    at endReadableNT (node:internal/streams/readable:1359:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+{"level":30,"time":"2025-09-29T12:52:37.254Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Error of node method  download"}
+{"level":30,"time":"2025-09-29T12:52:37.548Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2025-09-29T12:52:37.549Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","Take screenshot with options: ":{"path":"C:\\WebRobot\\logs\\browser\\screenshot\\fail-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2025-09-29T12:52:38.443Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2025-09-29T12:52:38.596Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2025-09-29T12:52:38.597Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","Take screenshot with options: ":{"path":"C:\\WebRobot\\logs\\browser\\screenshot\\robotframework-browser-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2025-09-29T12:52:38.951Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2025-09-29T12:52:38.971Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-29T12:52:38.977Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-29T12:52:38.982Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-29T12:52:38.985Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-29T12:52:38.990Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-29T12:52:38.997Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-29T12:52:39.004Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-29T12:52:39.009Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-29T12:52:39.015Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Changed active context"}
+{"level":30,"time":"2025-09-29T12:52:39.015Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Changing current active page: page=3012bb58-ad8a-4d42-b026-740473fbeec2"}
+{"level":30,"time":"2025-09-29T12:52:39.015Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Changed active page"}
+{"level":30,"time":"2025-09-29T12:52:39.030Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method closeContext"}
+{"level":30,"time":"2025-09-29T12:52:39.066Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Removed page=c13e0ce3-244d-44ed-9965-8cee642a9ce7 from context=9d4e216b-e94b-4a7c-91f5-2ca3bb1894cc page stack"}
+{"level":30,"time":"2025-09-29T12:52:39.206Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method closeContext"}
+{"level":30,"time":"2025-09-29T12:52:39.234Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-29T12:52:39.234Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-29T12:52:39.382Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-09-29T12:52:39.791Z","pid":7876,"hostname":"DESKTOP-K76BUEJ","msg":"End of node method closeAllBrowsers"}

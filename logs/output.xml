@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.13.3 on win32)" generated="2025-09-29T09:52:30.496940" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\WebRobot\tests">
+<suite id="s1-s1" name="Download" source="C:\WebRobot\tests\download.robot">
+<test id="s1-s1-t1" name="CT002 - Download de arquivos" line="18">
+<kw name="Abrir navegador 2" owner="base" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2025-09-29T09:52:31.011010" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\WebRobot\\logs\\browser\\traces\\temp\\8692c95f-0a83-4c06-b1c7-c785d18e42ba"}</msg>
+<msg time="2025-09-29T09:52:31.073068" level="INFO">Starting Browser process C:\Python313\Lib\site-packages\Browser\wrapper\index.js using port 62093</msg>
+<msg time="2025-09-29T09:52:31.073381" level="INFO">Node startup parameters: ['node', 'C:\\Python313\\Lib\\site-packages\\Browser\\wrapper\\index.js', '62093']</msg>
+<msg time="2025-09-29T09:52:33.950226" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\WebRobot\\logs\\browser\\traces\\temp\\8692c95f-0a83-4c06-b1c7-c785d18e42ba"}</msg>
+<arg>browser=chromium</arg>
+<arg>headless=false</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2025-09-29T09:52:31.008525" elapsed="2.942135"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2025-09-29T09:52:36.708067" level="INFO">Successfully initialized new page object and opened url: https://testautomationpractice.blogspot.com/p/download-files_25.html</msg>
+<msg time="2025-09-29T09:52:36.708297" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>https://testautomationpractice.blogspot.com/p/download-files_25.html</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2025-09-29T09:52:33.951232" elapsed="2.758086"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2025-09-29T09:52:36.862200" level="INFO">Text: 'Download Files'</msg>
+<arg>css=h3.post-title.entry-title</arg>
+<arg>equal</arg>
+<arg>Download Files</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2025-09-29T09:52:36.710059" elapsed="0.152368"/>
+</kw>
+<tag>dup</tag>
+<status status="PASS" start="2025-09-29T09:52:31.005231" elapsed="5.857452"/>
+</kw>
+<kw name="Download de arquivos" owner="download">
+<kw name="Click" owner="Browser">
+<msg time="2025-09-29T09:52:36.865768" level="INFO">Clicks the element 'css=#generateTxt:nth-of-type(1)'.</msg>
+<arg>css=#generateTxt:nth-of-type(1)</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-09-29T09:52:36.864405" elapsed="0.139604"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-09-29T09:52:37.007560" level="INFO">Clicks the element 'xpath=//a[text()='Download Text File']'.</msg>
+<arg>xpath=//a[text()='Download Text File']</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-09-29T09:52:37.005031" elapsed="0.246202"/>
+</kw>
+<kw name="Download" owner="Browser">
+<msg time="2025-09-29T09:52:38.462536" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-1.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-1.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-29T09:52:38.462996" level="INFO">See also file:///C:/WebRobot/logs/playwright-log.txt for additional details.</msg>
+<msg time="2025-09-29T09:52:38.466181" level="FAIL">Error: Context acceptDownloads is false</msg>
+<var>${file_object}</var>
+<arg>${DOWNLOAD_DIR}</arg>
+<tag>Page Content</tag>
+<doc>Download given url content.</doc>
+<status status="FAIL" start="2025-09-29T09:52:37.251728" elapsed="1.350697">Error: Context acceptDownloads is false</status>
+</kw>
+<kw name="Get File Size" owner="OperatingSystem">
+<var>${actual_size}</var>
+<arg>${file_object.saveAs}</arg>
+<doc>Returns and logs file size as an integer in bytes.</doc>
+<status status="NOT RUN" start="2025-09-29T09:52:38.602825" elapsed="0.000297"/>
+</kw>
+<status status="FAIL" start="2025-09-29T09:52:36.863358" elapsed="1.740059">Error: Context acceptDownloads is false</status>
+</kw>
+<kw name="Take Screenshot" owner="Browser" type="TEARDOWN">
+<msg time="2025-09-29T09:52:38.966484" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/robotframework-browser-screenshot-1.png" target="_blank"&gt;&lt;img src="browser/screenshot/robotframework-browser-screenshot-1.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="PASS" start="2025-09-29T09:52:38.604262" elapsed="0.362499"/>
+</kw>
+<msg time="2025-09-29T09:52:38.979441" level="INFO">Set timeout to: 10000</msg>
+<msg time="2025-09-29T09:52:39.014506" level="INFO">Switching context to context=9d4e216b-e94b-4a7c-91f5-2ca3bb1894cc in CURRENT</msg>
+<msg time="2025-09-29T09:52:39.042676" level="INFO">Successfully changed active context: context=9d4e216b-e94b-4a7c-91f5-2ca3bb1894cc</msg>
+<msg time="2025-09-29T09:52:39.222192" level="INFO">Successfully closed Context</msg>
+<tag>dup</tag>
+<status status="FAIL" start="2025-09-29T09:52:31.003204" elapsed="7.963956">Error: Context acceptDownloads is false</status>
+</test>
+<doc>Formas de fazer download no robot</doc>
+<status status="FAIL" start="2025-09-29T09:52:30.565599" elapsed="8.666634"/>
+</suite>
+<status status="FAIL" start="2025-09-29T09:52:30.500253" elapsed="8.751768"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">dup</stat>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="1" skip="0">Tests</stat>
+<stat name="Download" id="s1-s1" pass="0" fail="1" skip="0">Tests.Download</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
